@@ -32,7 +32,7 @@
   <project path="packages/apps/calculator" name="packages_apps_calculator" remote="cortenaos" />
   <project path="packages/apps/capsule" name="packages_apps_capsule" remote="cortenaos" />
   <project path="packages/apps/contacts" name="packages_apps_contacts" remote="cortenaos" groups="pdk-fs" />
-  <project path="packages/apps/contacts-picker" name="packages-_apps_contactspicker" remote="cortenaos" groups="pdk-fs" />
+  <project path="packages/apps/contacts-picker" name="packages_apps_contactspicker" remote="cortenaos" groups="pdk-fs" />
   <project path="packages/apps/gallery" name="packages_apps_gallery" remote="cortenaos" groups="pdk-fs" />
   <project path="packages/apps/glyph" name="packages_apps_glyph" remote="cortenaos" />
   <project path="packages/apps/launcher" name="packages_apps_launcher" remote="cortenaos" groups="pdk-fs,sysui-studio,pdk-cw-tvc" />
