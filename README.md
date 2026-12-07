@@ -16,16 +16,17 @@ Before building **CortenaOS**, make sure your environment includes:
 
 - A 64-bit x86 system
 - A Linux distribution with glibc 2.17 or later
-- At least 400 GB of free disk space
+- At least 400 GB of free disk space (250 GB to check out, 150 GB to build)
+- At least 64 GB of RAM
 
 ## Getting Started
 
 ```bash
 # Install required packages
-sudo apt-get install git-core gnupg flex bison build-essential zip curl zlib1g-dev libc6-dev-i386 x11proto-core-dev libx11-dev lib32z1-dev libgl1-mesa-dev libxml2-utils xsltproc unzip fontconfig
+sudo apt-get update
+sudo apt-get install git git-lfs gnupg flex bison build-essential zip curl zlib1g-dev libc6-dev-i386 x11proto-core-dev libx11-dev lib32z1-dev libgl1-mesa-dev libxml2-utils xsltproc unzip fontconfig
 
 # Install Repo
-sudo apt-get update
 sudo apt-get install repo
 repo version # Verify
 ```
@@ -52,8 +53,8 @@ sudo apt install ccache
 echo "export USE_CCACHE=1" >> ~/.bashrc
 echo "export CCACHE_EXEC=$(which ccache)" >> ~/.bashrc
 
-# Source bash environment
-bash
+# Reload bash environment
+source ~/.bashrc
 
 # Set cache size to 50GB
 ccache -M 50G
@@ -66,15 +67,15 @@ ccache -M 50G
 source build/envsetup.sh
 
 # Choose a target
-lunch cortena_<device_codename> bp4a userdebug
+lunch cortena_<device_codename> cp4a userdebug
 
 # Start compilation
-m cortena -j$(nproc --all)
+m
 ```
 
 ## Notes
 
 ```text
 Current release: CortenaOS 1.0 "Avalon"
-Based on Android 17 Release
+Based on Android 17 QPR2 Release
 ```
